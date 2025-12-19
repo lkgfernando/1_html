@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo Elemento</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    body {
+      background-color: black;
+      color: white;
+    }
+
+    h1 {
+      margin: 50px;
+    }
+
+    h1::first-line {
+      color: aqua;
+    }
+
+    h1::first-letter {
+      color: blueviolet;
+      font-size: 60px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure expedita eos magnam dolorum incidunt voluptate
+    similique et ipsam, cupiditate reiciendis dicta quis suscipit quas, corrupti, quam tempore reprehenderit sequi
+    obcaecati.</h1>
+</body>
+
+</html>

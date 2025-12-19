@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Romaneio</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --border: #dcdde1;
+            --bg: #f5f6fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            padding: 20px;
+            color: #2f3640;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary);
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h2 { color: var(--primary); text-transform: uppercase; }
+
+        /* Grid do Formulário */
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .form-group { display: flex; flex-direction: column; }
+        
+        .form-group.full { grid-column: span 3; }
+
+        label {
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #7f8c8d;
+        }
+
+        input, select {
+            padding: 10px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        /* Tabela de Itens */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        table th {
+            background: var(--primary);
+            color: white;
+            text-align: left;
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        table td {
+            padding: 10px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-add { background: var(--accent); color: white; margin-bottom: 10px; }
+        .btn-save { background: #27ae60; color: white; width: 100%; font-size: 16px; }
+        .btn-voltar { background: #7f8c8d; color: white; text-decoration: none; padding: 5px 15px; font-size: 12px; }
+
+        .btn:hover { opacity: 0.8; }
+
+        .total-box {
+            text-align: right;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h2>Novo Romaneio</h2>
+        <a href="index.html" class="btn-voltar">Voltar</a>
+    </header>
+
+    <form action="index.html" method="GET">
+        <div class="form-grid">
+            <div class="form-group">
+                <label>Nº ROMANEIO</label>
+                <input type="text" name="id_romaneio" value="00145" readonly>
+            </div>
+            <div class="form-group">
+                <label>DATA DE EMISSÃO</label>
+                <input type="date" name="data_emissao" required>
+            </div>
+            <div class="form-group">
+                <label>PLACA DO VEÍCULO</label>
+                <input type="text" name="placa" placeholder="ABC-1234" required>
+            </div>
+            <div class="form-group full">
+                <label>NOME DO MOTORISTA</label>
+                <input type="text" name="motorista" placeholder="Nome Completo" required>
+            </div>
+            <div class="form-group full">
+                <label>DESTINO / CLIENTE</label>
+                <input type="text" name="destino" placeholder="Cidade ou Nome da Empresa">
+            </div>
+        </div>
+
+        <h3>Itens da Carga</h3>
+        <button type="button" class="btn btn-add">+ Adicionar Item</button>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Cód.</th>
+                    <th>Descrição do Produto</th>
+                    <th>Qtd</th>
+                    <th>Peso (kg)</th>
+                    <th>Valor (R$)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><input type="text" style="width: 50px;"></td>
+                    <td><input type="text" style="width: 100%;"></td>
+                    <td><input type="number" style="width: 60px;"></td>
+                    <td><input type="number" step="0.01" style="width: 80px;"></td>
+                    <td><input type="number" step="0.01" style="width: 80px;"></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="total-box">
+            Total Peso: 0.00 kg | Valor Total: R$ 0.00
+        </div>
+
+        <button type="submit" class="btn btn-save">Finalizar e Salvar Romaneio</button>
+    </form>
+</div>
+
+</body>
+</html>

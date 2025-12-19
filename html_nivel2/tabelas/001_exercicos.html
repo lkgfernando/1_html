@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercios de tabelas</title>
+  <style>
+    table {
+      width: 50%;
+    }
+
+    table,
+    th,
+    td {
+      border: 2px solid #000;
+      border-collapse: collapse;
+      padding: 20px;
+    }
+
+    th {
+      background-color: rgb(67, 129, 199);
+    }
+
+    td {
+      background-color: rgb(222, 184, 135);
+    }
+
+    .doble {
+      background-color: rgb(213, 128, 17);
+    }
+  </style>
+</head>
+
+<body>
+  <span>Tabela 1</span>
+  <table>
+    <tr>
+      <th colspan="2"></th>
+      <th colspan="2"></th>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+  <span>Tabela 2</span>
+  <table>
+    <tr>
+      <th colspan="4"></th>
+    </tr>
+    <tr>
+      <th colspan="2"></th>
+      <th colspan="2"></th>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <span>Tabela 3</span>
+
+  <table>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+    <tr>
+      <td></td>
+      <td colspan="2" class="doble"></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td colspan="2" class="doble"></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+
+  <span>Tabela 4</span>
+  <table>
+    <tbody>
+      <tr>
+        <th rowspan="2"></th>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+      </tr>
+      <tr>
+        <th rowspan="2"></th>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <span>Tabela 5</span>
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th colspan="2"></th>
+        <th colspan="2"></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th rowspan="4"></th>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </tbody>>
+  </table>
+
+  <span>Tabela 6</span>
+  <table>
+    <thead>
+      <tr>
+        <th colspan="2"></th>
+        <th></th>
+        <th></th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th rowspan="4"></th>
+        <th rowspan="2"></th>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <th rowspan="2"></th>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+
+</html>

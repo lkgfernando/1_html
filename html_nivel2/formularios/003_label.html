@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Dashboard de Estudos HTML</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Meus Estudos de Desenvolvimento Web</h1>
+      <p>Acompanhamento de progresso e exemplos práticos</p>
+    </header>
+
+    <div class="container">
+        <form action="https://sys4soft.com/udemy/forms/index.php" method="post">
+    <div class="form-container">
+      <h3>Formulário</h3>
+        <div class="form-group">
+          <label for="campo-usuario">Usuário:</label>
+          <input type="text" id="campo-usuario" name="usuario">
+        </div>
+        <div class="form-group">
+          <label for="campo-senha">Senha:</label>
+          <input type="password" id="campo-senha" name="senha" required>
+        </div>
+        <div class="form-group">
+            <input type="submit" value="Enviar">
+        </div>
+    </div>
+  </form>
+    </div>
+    <div class="form-footer">
+      <form action="../index.html" method="GET">
+        <input type="hidden" name="status" value="concluido" />
+        <button type="submit" class="btn-voltar">
+          Finalizar Aula e Voltar
+        </button>
+      </form>
+    </div>
+
+    <footer>
+      <p>Foco, força e café! ☕</p>
+    </footer>
+  </body>
+</html>

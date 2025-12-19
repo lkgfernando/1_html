@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Dashboard de Estudos HTML</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Meus Estudos de Desenvolvimento Web</h1>
+      <p>Acompanhamento de progresso e exemplos práticos de formularios</p>
+    </header>
+
+    <div class="container">
+      <form action="https://sys4soft.com/udemy/forms/index.php" method="post">
+        <div class="form-container">
+          <h3>Elemento Select</h3>
+          <div class="form-group">
+            <label>Escolha uma opção:</label>
+            <select name="campo_selecao" id="">
+              <optgroup label="Mercosul">
+                <option value="BR">Brasil</option>
+                <option value="AR">Argentina</option>
+                <option value="PY">Paraguai</option>
+                <option value="UY">Uruguai</option>
+              </optgroup>
+              <optgroup label="Union Europeia">
+                <option value="PT">Portugal</option>
+                <option value="ES">Espanha</option>
+                <option value="FR">França</option>
+                <option value="IT">Itália</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <input type="submit" value="Enviar" class="btn-voltar" />
+          </div>
+        </div>
+      </form>
+    </div>
+    <div class="form-footer">
+      <form action="../index.html" method="GET">
+        <input type="hidden" name="status" value="concluido" />
+        <button type="submit" class="btn-voltar">
+          Finalizar Aula e Voltar
+        </button>
+      </form>
+    </div>
+
+    <footer>
+      <p>Foco, força e café! ☕</p>
+    </footer>
+  </body>
+</html>

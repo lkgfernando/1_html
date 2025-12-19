@@ -1,0 +1,32 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  width: 900px;
+  background-color: #AA84B8;
+}
+
+.titulo {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #610e19;
+  margin: 15px;
+  padding: 15px;
+}
+
+.fonte {
+  margin: 10px;
+  padding: 10px;
+}
+
+.img-marte {
+  margin: 15px;
+  padding: 20px;
+}
+
+.container {
+  margin: 15px;
+  padding: 20px;
+}
